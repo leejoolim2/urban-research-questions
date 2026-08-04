@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/30710514/README.md)
 # From Urban Problems to Research Questions
 
 Companion repository for the book *From Urban Problems to Research Questions: A Workbook for Turning Urban Observations into Research Questions in Southeast Asia* by Joolim Lee, PhD (2026).
@@ -53,10 +54,10 @@ The same applies to a source that should be listed and is not.
 
 ## The other books
 
-**M-track — *Starting With What You Have: Quantitative and Spatial Methods for Urban Research in the Global South***
+**M-track: *Starting With What You Have: Quantitative and Spatial Methods for Urban Research in the Global South***
 Where the methods named in Chapter 9 of this book are actually executed, with data and code.
 
-**T-track — *QGIS and AI for Urban Planners***
+**T-track: *QGIS + AI for Urban Planners: A Hands-On Guide to Open-Data Spatial Analysis in Cambodia and Vietnam***
 In preparation.
 
 ---
