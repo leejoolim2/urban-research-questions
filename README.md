@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/30710514/README.md)
 # From Urban Problems to Research Questions
 
 Companion repository for the book *From Urban Problems to Research Questions: A Workbook for Turning Urban Observations into Research Questions in Southeast Asia* by Joolim Lee, PhD (2026).
